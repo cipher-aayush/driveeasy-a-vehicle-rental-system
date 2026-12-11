@@ -8,6 +8,11 @@ import { CITIES, RENTAL_POLICIES, type Vehicle } from "@/lib/vehicles";
 import heroImage from "@/assets/hero-suv.jpg";
 import bookingTutorial from "@/assets/driveeasy-booking-tutorial.mp4.asset.json";
 
+const bookingTutorialUrl = new URL(
+  bookingTutorial.url,
+  import.meta.env["VITE_DRIVEEASY_ASSET_ORIGIN"] || "https://driveeasy-drive-your-way.lovable.app",
+).toString();
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -159,7 +164,7 @@ function Landing() {
 
           <div className="relative">
             <video
-              src={bookingTutorial.url}
+              src={bookingTutorialUrl}
               poster={heroImage}
               aria-label="How to book a DriveEasy rental vehicle in five steps"
               autoPlay
