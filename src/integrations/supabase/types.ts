@@ -16,7 +16,7 @@ export type Database = {
     Tables: {
       bookings: {
         Row: {
-          addons: Json
+          addons: NonNullable<Json>
           addons_amount: number
           base_amount: number
           created_at: string
@@ -38,8 +38,9 @@ export type Database = {
           user_id: string
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
-          addons?: Json
+          addons?: NonNullable<Json>
           addons_amount?: number
           base_amount?: number
           created_at?: string
@@ -62,7 +63,7 @@ export type Database = {
           vehicle_id: string
         }
         Update: {
-          addons?: Json
+          addons?: NonNullable<Json>
           addons_amount?: number
           base_amount?: number
           created_at?: string
@@ -101,6 +102,7 @@ export type Database = {
           user_id: string
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -135,6 +137,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -166,6 +169,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -203,6 +207,7 @@ export type Database = {
           trips: number
           type: string
         }
+        ComputedFields: never
         Insert: {
           available?: boolean
           brand: string
