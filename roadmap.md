@@ -11,3 +11,7 @@
 - [ ] Real availability calendar + real price quote on vehicle detail and booking flow
 - [x] Homepage booking tutorial video, Scooty type, uploaded booking photo, and scroll-reactive background
 - [ ] Floating DriveEasy AI chat with session-only multi-conversation chat, streamed replies, and an animated popup
+- [ ] Smooth mobile navigation and responsive home, vehicle, booking, dashboard, and admin layouts
+- [ ] Show clear success and failure alerts for sign-in, bookings, profile, and admin changes
+- [ ] Handle Google sign-in results and errors; provider is enabled, while local redirect allow-lists may still need configuration
+- [ ] Reduce DriveEasy assistant first-response delay while retaining streamed replies and session-only conversations
